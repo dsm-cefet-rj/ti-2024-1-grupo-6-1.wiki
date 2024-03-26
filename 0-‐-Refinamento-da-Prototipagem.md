@@ -37,8 +37,9 @@
 
 <h2> Responsáveis por entidade/funcionalidade  <h2>
 
-* Projetos - Caio 
-* Serviços - Matheus
-* Categorias - Sara 
-
+<span style="font-size: smaller;">
+    * Projetos - Caio 
+    * Serviços - Matheus
+    * Categorias - Sara 
+</span>
 
