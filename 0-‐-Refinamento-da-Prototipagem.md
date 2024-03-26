@@ -1,4 +1,4 @@
-<h2> Matriz CRUD <h2>
+ # Matriz CRUD  
 
 | Caso de Uso          | Projeto     | Categoria de Uso | Serviço |
 |----------------------|-------------|------------------|---------|
@@ -14,11 +14,13 @@
 | Deletar Serviço      |             |                  |   D     |
 | Relatório do Projeto |    R        |       R          |   R     |
 
-<h2> Matriz Perfil X Funcionalidade <h2>
+
+# Matriz Perfil X Funcionalidade 
 
 
+# Priorização dos Requisitos 
 
-<h2> Priorização dos Requisitos <h2>
+
 
 1. Criar Conta
 2. Criar Projeto
@@ -35,11 +37,14 @@
 13. Deletar Categoria
 14. Deletar Conta
 
-<h2> Responsáveis por entidade/funcionalidade  <h2>
 
-<span style="font-size: smaller;">
-    * Projetos - Caio 
-    * Serviços - Matheus
-    * Categorias - Sara 
-</span>
+# Responsáveis por entidade/funcionalidade 
+
+
+
+
+* Projetos - Caio 
+* Serviços - Matheus
+* Categorias - Sara 
+
 
