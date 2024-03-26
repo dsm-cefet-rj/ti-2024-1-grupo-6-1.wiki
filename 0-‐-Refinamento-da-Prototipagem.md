@@ -1,4 +1,4 @@
-<h1> Matriz CRUD <h1>
+<h2> Matriz CRUD <h2>
 
 | Caso de Uso          | Projeto     | Categoria de Uso | Serviço |
 |----------------------|-------------|------------------|---------|
@@ -13,3 +13,9 @@
 | Alterar Serviço      |             |                  |   RU    |
 | Deletar Serviço      |             |                  |   D     |
 | Relatório do Projeto |    R        |       R          |   R     |
+
+<h2> Matriz Perfil X Funcionalidade <h2>
+
+<h2> Priorização dos Requisitos <h2>
+
+
