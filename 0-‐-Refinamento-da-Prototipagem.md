@@ -17,6 +17,24 @@
 
 # Matriz Perfil X Funcionalidade 
 
+| Funcionalidade          | Usuário    | Administrador | 
+|-------------------------|------------|---------------|
+| Criar Conta             |    x       |      x        |   
+| Editar Conta            |    x       |               | 
+| Deletar Conta           |    x       |      x        | 
+| Criar Projeto           |    x       |      x        | 
+| Ver Projeto             |    x       |      x        | 
+| Deletar Projeto         |    x       |      x        | 
+| Alterar Projeto         |    x       |      x        | 
+| Criar Categoria         |            |      x        | 
+| Alterar Categoria       |            |      x        | 
+| Deletar Categoria       |            |      x        | 
+| Criar Serviço           |    x       |      x        | 
+| Deletar Serviço         |    x       |      x        | 
+| Alterar Serviço         |    x       |      x        | 
+| Relatório do Projeto    |    x       |      x        | 
+
+                     
 
 # Priorização dos Requisitos 
 
