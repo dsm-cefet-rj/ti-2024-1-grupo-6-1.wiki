@@ -1,4 +1,4 @@
-##2. Escopo Macro do Projeto
+## 2. Escopo Macro do Projeto
 
 
 
@@ -16,4 +16,4 @@ A plataforma  irá fazer assinaturas especiais  isso com startups, como elas sã
    * A plataforma será gratuita para empresas juniors
    * Startups terão descontos
 
-##3. Riscos do Projeto
+## 3. Riscos do Projeto
