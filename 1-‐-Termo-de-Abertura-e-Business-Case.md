@@ -17,3 +17,8 @@ A plataforma  irá fazer assinaturas especiais  isso com startups, como elas sã
    * Startups terão descontos
 
 ## 3. Riscos do Projeto
+
+### Riscos Específicos
+
+   *Segurança da plataforma contra a proteção de dados
+   *Espaço grande para armazenamento de grandes empresas
