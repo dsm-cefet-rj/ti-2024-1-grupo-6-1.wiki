@@ -20,5 +20,5 @@ A plataforma  irá fazer assinaturas especiais  isso com startups, como elas sã
 
 ### Riscos Específicos
 
-   *Segurança da plataforma contra a proteção de dados
-   *Espaço grande para armazenamento de grandes empresas
+   * Segurança da plataforma contra a proteção de dados
+   * Espaço grande para armazenamento de grandes empresas
