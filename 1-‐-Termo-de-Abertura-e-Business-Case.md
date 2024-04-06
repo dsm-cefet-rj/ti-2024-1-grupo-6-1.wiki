@@ -1,4 +1,6 @@
-## Escopo Macro do Projeto
+##2. Escopo Macro do Projeto
+
+
 
 ### Introdução 
 
@@ -13,3 +15,5 @@ A plataforma  irá fazer assinaturas especiais  isso com startups, como elas sã
    * Construir uma plataforma online para gerenciamento de projetos
    * A plataforma será gratuita para empresas juniors
    * Startups terão descontos
+
+##3. Riscos do Projeto
