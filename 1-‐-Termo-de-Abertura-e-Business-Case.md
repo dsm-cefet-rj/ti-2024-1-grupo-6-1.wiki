@@ -27,9 +27,18 @@ A plataforma  irá fazer assinaturas especiais  isso com startups, como elas sã
 
 ### Stakeholders
 
-
+| Título                                 |               Objetivo no Projeto               |
+|------------------------------------------------------------------------------------------|
+| Cliente                                |              Empresas                           |                  
+| Desenvolvedores do projeto             |    equipe de desenvolvimento                    |
+| Gestão do projeto                      |     equipe que gerencia e direciona o projeto   |
 
 ### Benefícios
+
+* Fácil organização de projetos
+* acesso gratuito para empresas juniors
+* acesso com desconto para startups
+* Maior organização financeira: Empresas podem controlar melhor os custos do projeto
 
 ## 5. Business Case
 
