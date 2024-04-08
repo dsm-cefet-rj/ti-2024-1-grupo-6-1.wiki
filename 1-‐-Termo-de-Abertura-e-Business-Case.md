@@ -28,7 +28,7 @@ A plataforma  irá fazer assinaturas especiais  isso com startups, como elas sã
 ### Stakeholders
 
 | Título                                 |               Objetivo no Projeto               |
-|------------------------------------------------------------------------------------------|
+|----------------------------------------|-------------------------------------------------|
 | Cliente                                |              Empresas                           |                  
 | Desenvolvedores do projeto             |    equipe de desenvolvimento                    |
 | Gestão do projeto                      |     equipe que gerencia e direciona o projeto   |
