@@ -23,7 +23,7 @@ A plataforma  irá fazer assinaturas especiais  isso com startups, como elas sã
    * Segurança da plataforma contra a proteção de dados
    * Espaço grande para armazenamento de grandes empresas
 
-## 4. Stakeholders e benefícios do projeto
+## 4. Stakeholders e Benefícios 
 
 ### Stakeholders
 
