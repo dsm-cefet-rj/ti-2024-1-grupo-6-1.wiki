@@ -22,3 +22,16 @@ A plataforma  irá fazer assinaturas especiais  isso com startups, como elas sã
 
    * Segurança da plataforma contra a proteção de dados
    * Espaço grande para armazenamento de grandes empresas
+
+## 4. Stakeholders e benefícios do projeto
+
+### Stakeholders
+
+
+
+### Benefícios
+
+## 5. Business Case
+
+Para a realização do projeto os programadores não irão receber equipamentos para realiza-lo. O investimento inicial será voltado ao desenvolvimento do software, quando eles terminarem de construir o software o mesmo será lançado.
+
