@@ -1,4 +1,5 @@
 Gerenciamento de Escopo do Projeto ProjectEase
+
 Objetivo: Facilitar a organização, criação e gerenciamento de custos de projetos para empresas.
 
 Requisitos:
