@@ -13,7 +13,7 @@ Criação, edição e exclusão de serviços para cada projeto
 Controle do orçamento total e utilizado por projeto
 Pré-criação de categorias por administradores
 Criação de novas categorias por administradores
-Visualização de todos os usuários cadastrados por administradores
+Visualização de todos os usuários cadastrados por administradores 
 Relatórios de custos por projeto e categoria
 Telas:
 
