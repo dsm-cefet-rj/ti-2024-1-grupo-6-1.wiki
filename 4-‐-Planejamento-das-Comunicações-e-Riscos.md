@@ -8,4 +8,4 @@
 ![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/bc04954f-d939-4ba6-a393-f6ba70a7a663)
 
 # Analise Quantitativa de Custo
-![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/2f81463b-fb47-41c6-89a5-d1be4df21159)
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/cda4b220-4698-41d6-9ef9-8aabec7386bd)
