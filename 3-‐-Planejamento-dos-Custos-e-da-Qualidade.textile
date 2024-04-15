@@ -1,6 +1,7 @@
-Planejamento de Custos
+# Planejamento de Custos
 
-Plano de Custos:
+* Plano de Custos:
+
 Fase 1: Planejamento do Projeto - R$ 1.000
 Definição do Escopo e Objetivos: R$ 150
 Gerenciamento de Escopo: R$ 150
@@ -27,14 +28,19 @@ Preparação para Entrega: R$ 450
 Entrega e Implementação: R$ 600
 Total Estimado: R$ 10.000
 
-.
 
-Plano de Qualidade
+***
 
-Objetivo
+
+
+# Plano de Qualidade
+
+* Objetivo
+
 Garantir que o projeto esteja dentro dos conformes para atender os requisitos do cliente, mantendo as entregas dentro do prazo e do orçamento, permitindo a entrega de um produto final que esteja adequado ao padrão de qualidade esperado pelo cliente.
 
-Processos de Garantia de Qualidade:
+* Processos de Garantia de Qualidade:
+
 Revisão de Código: Todos os códigos serão revisados por outros membros da equipe para garantir a qualidade e aderência aos padrões definidos.
 Testes Automatizados: Serão realizados testes unitários, de integração e de sistema para garantir a funcionalidade e a integridade do sistema.
 Testes de Usabilidade: Testes de usabilidade serão realizados para garantir uma experiência do usuário intuitiva e agradável.
@@ -42,7 +48,8 @@ Avaliação de Segurança: Serão realizadas auditorias de segurança para ident
 Avaliação de Desempenho: Realização de avaliações periódicas para monitorar o desempenho do projeto em relação aos critérios de qualidade definidos.
 Feedback dos Usuários: Coleta e análise do feedback dos usuários para identificar áreas de melhoria contínua.
 
-Ferramentas:
+* Ferramentas:
+
 Comunicação: Microsoft Teams e WhatsApp
 Software para a gerencia do projeto: Project Libre
 Software para programação: Visual Studio Code (VSCode)
