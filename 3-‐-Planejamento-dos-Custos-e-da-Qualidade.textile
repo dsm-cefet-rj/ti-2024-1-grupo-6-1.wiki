@@ -33,7 +33,8 @@ Revisão de Código: Todos os códigos serão revisados por outros membros da eq
 Testes Automatizados: Serão realizados testes unitários, de integração e de sistema para garantir a funcionalidade e a integridade do sistema.
 Testes de Usabilidade: Testes de usabilidade serão realizados para garantir uma experiência do usuário intuitiva e agradável.
 Avaliação de Segurança: Serão realizadas auditorias de segurança para identificar e corrigir vulnerabilidades potenciais.
-
+Avaliação de Desempenho: Realização de avaliações periódicas para monitorar o desempenho do projeto em relação aos critérios de qualidade definidos.
+Feedback dos Usuários: Coleta e análise do feedback dos usuários para identificar áreas de melhoria contínua.
 .
 
 Ferramentas:
