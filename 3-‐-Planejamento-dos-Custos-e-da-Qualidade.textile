@@ -55,6 +55,5 @@ Feedback dos Usuários: Coleta e análise do feedback dos usuários para identif
 
 Comunicação: Microsoft Teams e WhatsApp
 Software para a gerencia do projeto: Project Libre
-Software para programação: Visual Studio Code (VSCode)
-Banco de Dados MySQL
+Software para programação: Visual Studio Code
 Repositório Online: GitHub
