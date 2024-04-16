@@ -16,7 +16,9 @@
 
 
 ### Analise Qualitativa de Riscos
-![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/79548b73-df85-4dfc-a3b8-e380413b7e5f)
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/d7e149c5-c831-48b6-ab0f-0d8d6618caff)
+
+
 
 
 ### Analise Quantitativa de Custo
