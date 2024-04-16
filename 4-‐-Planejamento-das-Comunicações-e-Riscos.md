@@ -1,11 +1,24 @@
-# Planejamento das Comunicações
-![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/4a14e2a1-f0d0-47b1-96d9-c9e2c11b06d6)
+## Planejamento das Comunicações
 
-# Planejamento de Risco
-![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/c42ee8a4-62be-4f05-8b20-70e2d4c1d8e8)
+| COMUNICAÇÃO                                       | PÚBLICO-ALVO                   | REMETENTE          | FORMATO        | MEIO     | FREQUÊNCIA    |
+|---------------------------------------------------|--------------------------------|--------------------|----------------|----------|----------------|
+| Entrega da documentação                            | Todos os participantes do projeto | Todos os participantes do projeto | GitHub        | Wiki     | Semanalmente   |
+| Reuniões de Resolução de Problemas                 | Todos os participantes do projeto | Grupo de gerência  | Mensagem       | Whatsapp | Ocasionalmente |
+| Contato com a equipe de PSW para esclarecimento de dúvidas | Todos os participantes do projeto | Grupo de gerência  | Mensagem       | Teams    | Ocasionalmente |
+| Upload dos códigos                                 | Grupo de PSW                   | Grupo de PSW       | GitHub         | Repositórios | Semanalmente   |
+| Reunião de Desenvolvimento                         | Grupo de PSW                   | Grupo de PSW       | Mensagem ou chamada | Whatsapp | Semanalmente   |
 
-# Analise Qualitativa de Riscos
-![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/bc04954f-d939-4ba6-a393-f6ba70a7a663)
 
-# Analise Quantitativa de Custo
-![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/cda4b220-4698-41d6-9ef9-8aabec7386bd)
+## Planejamento de Risco
+
+### Definição da Probabilidade de Risco
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/65fc6f77-931c-46d1-a21c-1f96536f40e7)
+
+
+### Analise Qualitativa de Riscos
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/79548b73-df85-4dfc-a3b8-e380413b7e5f)
+
+
+### Analise Quantitativa de Custo
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/2f0b85ca-bef0-4930-9a08-c64f2452950f)
+
