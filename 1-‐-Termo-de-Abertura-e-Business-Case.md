@@ -1,37 +1,31 @@
-## 2. Escopo Macro do Projeto
+## Escopo Macro do Projeto
 
+### Finalidade
 
+A concepção do projeto consiste na elaboração de uma plataforma online destinada a facilitar a organização e gestão de projetos empresariais, incluindo o controle de custos associados. Para acessar e utilizar a plataforma, os usuários deverão registrar-se no site e efetuar o login. Posteriormente, terão a capacidade de criar projetos, definindo seus respectivos nomes, orçamentos e categorias.
 
-### Introdução 
-
-A ideia do projeto baseia-se na criação de uma plataforma que irá facilitar a organização e a criação de projetos para uma empresa e o seu gerenciamento de custos. Ela é online, o usuário para utilizá-la necessita se cadastra no site e fazer login, depois disso é permitido a criação de projetos no qual são delimitados seu nome, orçamento e categoria.
-
-A plataforma será gratuita para empresas juniors, como essas empresas possuem um baixo orçamento elas poderiam utilizar a plataforma sem perder custos.Isso ajudaria eles, pois a organização de projetos iria ser eficiente e com custo baixo.
-
-A plataforma  irá fazer assinaturas especiais  isso com startups, como elas são empresas que estão crescendo a ferramenta irá ajudar muito eles e também eles irão precisar gastar menos o que acarretará na sobra de mais dinheiro para seu crescimento.
 
 ### Objetivos
 
-   * Construir uma plataforma online para gerenciamento de projetos
-   * A plataforma será gratuita para empresas juniors
-   * Startups terão descontos
+* Gratuidade para Empresas Júniores: A plataforma será disponibilizada gratuitamente para empresas juniores. Esta decisão visa atender às necessidades dessas empresas que, devido aos seus orçamentos limitados, poderão se beneficiar da ferramenta sem incorrer em custos adicionais. Tal medida contribuirá para a eficiência na organização de projetos e para a manutenção de custos reduzidos.
 
-## 3. Riscos do Projeto
+* Parcerias com Startups: Adicionalmente, a plataforma estabelecerá parcerias mediante assinaturas especiais com startups. Considerando que estas empresas encontram-se em fase de crescimento, a utilização da ferramenta será de grande valia, possibilitando uma gestão mais eficaz dos recursos financeiros. Além disso, ao reduzir os gastos com a plataforma, as startups poderão direcionar uma parcela maior de seus recursos para investimentos em seu desenvolvimento e expansão.
 
-### Riscos Específicos
 
-   * Segurança da plataforma contra a proteção de dados
-   * Espaço grande para armazenamento de grandes empresas
-
-## 4. Stakeholders e Benefícios 
+## Stakeholders e Benefícios 
 
 ### Stakeholders
 
 | Título                                 |               Objetivo no Projeto               |
 |----------------------------------------|-------------------------------------------------|
 | Cliente                                |              Empresas                           |                  
-| Desenvolvedores do projeto             |    equipe de desenvolvimento                    |
-| Gestão do projeto                      |     equipe que gerencia e direciona o projeto   |
+| Desenvolvedores do projeto             |    Equipe de Desenvolvimento                    |
+| Gestão do projeto                      |     Equipe que Gerencia   |
+
+
+## Business Case
+Para a realização do projeto os programadores não irão receber equipamentos para realiza-lo. O investimento inicial será voltado ao desenvolvimento do software, quando eles terminarem de construir o software o mesmo será lançado.
+
 
 ### Benefícios
 
@@ -40,7 +34,42 @@ A plataforma  irá fazer assinaturas especiais  isso com startups, como elas sã
 * acesso com desconto para startups
 * Maior organização financeira: Empresas podem controlar melhor os custos do projeto
 
-## 5. Business Case
 
-Para a realização do projeto os programadores não irão receber equipamentos para realiza-lo. O investimento inicial será voltado ao desenvolvimento do software, quando eles terminarem de construir o software o mesmo será lançado.
+### Riscos 
+
+* Equipe: Os desafios envolvem a possível resistência dos colaboradores à mudança, a demanda por treinamento adicional e os potenciais custos adicionais relacionados à contratação de profissionais especializados.
+
+* Clientes: Há riscos associados à receptividade do sistema pelos clientes, bem como a possíveis questões de usabilidade ou falhas técnicas que poderiam comprometer a experiência do cliente de forma negativa.
+
+* Condições de Mercado: Alterações nas preferências dos consumidores, variações nos preços de mercado ou condições econômicas desfavoráveis podem influenciar a sustentabilidade financeira do projeto.
+
+* Concorrência: A entrada de concorrentes com sistemas comparáveis ou estratégias alternativas pode exigir ajustes contínuos para assegurar a manutenção de uma posição competitiva no mercado.
+
+
+## Cronograma de Marcos
+
+* Prototipoagem (Equipe de Desenvolvimento) – 19/03/2024
+* Teste Final Front-End (Equipe de Gerência) – 15/04/2024
+* Entrega do Front-End (Equipe de Desenvolvimento) – 16/04/2024
+* Teste Final Back-End (Equipe de Gerência) – 17/06/2024
+* Entrega do Back-End (Equipe de Desenvolvimento) –18/06/2024
+
+
+## Critérios de Aceitação e Término do Projeto
+
+Para aceitação: O projeto deve contemplar, no mínimo, o fluxo principal da plataforma ProjectEase, que seria:
+* Funcionalidade de cadastro e login para os usuários;
+* Desenvolvimento das telas relacionadas à criação, edição, visualização e exclusão de projetos;
+* Implementação das funcionalidades para adicionar, visualizar, editar e excluir serviços associados aos projetos;
+* Desenvolvimento das funcionalidades relacionadas à criação, edição, visualização e exclusão de categorias;
+* Criação de um painel administrativo que permita aos administradores visualizarem todos os usuários cadastrados e gerenciarem as categorias e projetos.
+
+Para termino: O projeto será considerado finalizado quando todos os itens propostos pelos Critérios de Aceitação forem plenamente implementados e os testes realizados confirmarem a adequação e funcionalidade da plataforma.
+
+
+## Recursos
+Os computadores dos alunos estão equipados com ambientes de desenvolvimento, e o professor da disciplina criou um repositório específico para a inserção dos códigos. Além disso, estão disponíveis tutoriais em vídeo e repositórios contendo projetos anteriores para consulta.
+
+## Riscos do Projeto
+Como um software criado como parte de um projeto acadêmico e supervisionado por outra disciplina, os desafios do projeto englobam a potencial ocorrência de atrasos nas entregas semanais. Adicionalmente, pode haver a ausência da aplicação de boas práticas de codificação devido à limitada familiaridade com as ferramentas utilizadas.
 
