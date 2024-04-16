@@ -2,7 +2,7 @@
 
 ### Plano de Custos:
 
-| Fase                         | Valor    |
+| Atividades                        | Valor    |
 |------------------------------|----------|
 | **Fase 1: Planejamento do Projeto**  | **R$ 1.000** |
 | Definição do Escopo e Objetivos | R$ 150   |
@@ -34,6 +34,11 @@
 
 ## Plano de Qualidade
 
+### Responsabilidades
+
+* A equipe de gerenciamento do projeto é responsável pela implementação do plano de qualidade e sua execução. 
+* Os programadores são encarregados de entregar o sistema de acordo com os critérios definidos e fornecer feedback sobre o progresso do projeto em uma base semanal.
+
 ### Objetivo
 
 Garantir que o projeto esteja dentro dos conformes para atender os requisitos do cliente, mantendo as entregas dentro do prazo e do orçamento, permitindo a entrega de um produto final que esteja adequado ao padrão de qualidade esperado pelo cliente.
@@ -47,7 +52,9 @@ Garantir que o projeto esteja dentro dos conformes para atender os requisitos do
 
 ### Ferramentas:
 
-Comunicação: Microsoft Teams e WhatsApp
-Software para a gerencia do projeto: Project Libre
-Software para programação: Visual Studio Code
-Repositório Online: GitHub
+ | Atividade                          | Meio                |                    
+|-------------------------------|-------------------------|
+| **Comunicação**               |     Microsoft Teams e WhatsApp  |       
+| **Software para Gerência do Projeto** |           Project Libre          |
+| **Software para Programação** |        Visual Studio Code                    |
+| **Repositório Online**        |     GitHub                          |
