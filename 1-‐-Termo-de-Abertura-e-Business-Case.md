@@ -50,7 +50,7 @@ A concepção do projeto consiste na elaboração de uma plataforma online Proje
 * Teste Final Back-End (Equipe de Gerência) – 17/06/2024
 * Entrega do Back-End (Equipe de Desenvolvimento) –18/06/2024
 
-## Return on Investment (ROI)
+## Business Case
 
 ### Custo dos Desenvolvedores:
 
