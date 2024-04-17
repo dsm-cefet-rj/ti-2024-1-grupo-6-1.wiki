@@ -2,7 +2,7 @@
 
 ### Finalidade
 
-A concepção do projeto consiste na elaboração de uma plataforma online destinada a facilitar a organização e gestão de projetos empresariais, incluindo o controle de custos associados. Para acessar e utilizar a plataforma, os usuários deverão registrar-se no site e efetuar o login. Posteriormente, terão a capacidade de criar projetos, definindo seus respectivos nomes, orçamentos e categorias.
+A concepção do projeto consiste na elaboração de uma plataforma online ProjectEase destinada a facilitar a organização e gestão de projetos empresariais, incluindo o controle de custos associados. Para acessar e utilizar a plataforma, os usuários deverão registrar-se no site e efetuar o login. Posteriormente, terão a capacidade de criar projetos, definindo seus respectivos nomes, orçamentos e categorias.
 
 
 ### Objetivos
