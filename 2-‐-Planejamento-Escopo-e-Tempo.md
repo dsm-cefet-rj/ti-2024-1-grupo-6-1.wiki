@@ -2,7 +2,8 @@
 
 # EAP
 
-![gerenciaEAP](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/9ddeed96-7a76-4fd4-9444-d9362d090aa4)
+![Inserir um pouquinho de texto](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/39592930-99ad-431b-a2a3-f24063d8bcf9)
+
 
 ## Gerenciamento de Tempo do Projeto
 
