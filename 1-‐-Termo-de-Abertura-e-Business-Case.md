@@ -23,10 +23,6 @@ A concepção do projeto consiste na elaboração de uma plataforma online Proje
 | Gestão do projeto                      |     Equipe que Gerencia   |
 
 
-## Business Case
-Para a realização do projeto os programadores não irão receber equipamentos para realiza-lo. O investimento inicial será voltado ao desenvolvimento do software, quando eles terminarem de construir o software o mesmo será lançado.
-
-
 ### Benefícios
 
 * Fácil organização de projetos
@@ -53,6 +49,22 @@ Para a realização do projeto os programadores não irão receber equipamentos 
 * Entrega do Front-End (Equipe de Desenvolvimento) – 16/04/2024
 * Teste Final Back-End (Equipe de Gerência) – 17/06/2024
 * Entrega do Back-End (Equipe de Desenvolvimento) –18/06/2024
+
+## Return on Investment (ROI)
+
+### Custo dos Desenvolvedores:
+
+| Parâmetro                               | Detalhes                  |
+|-----------------------------------------|---------------------------|
+| Número de desenvolvedores               | 3                         |
+| Número de gerentes                      | 1                         |
+| Salário dos desenvolvedores e gerentes  | R$ 15,60 (hora)           |
+| Horas trabalhadas por dia               | 8 horas                   |
+| Número de dias de desenvolvimento       | 74                        |
+| Salário total dos desenvolvedores       | R$ 36.940,00              |
+| Custo diário por desenvolvedor          | R$ 124,66                 |
+| Custo total diário para os 4 desenvolvedores | R$ 498,64            |
+
 
 
 ## Critérios de Aceitação e Término do Projeto
