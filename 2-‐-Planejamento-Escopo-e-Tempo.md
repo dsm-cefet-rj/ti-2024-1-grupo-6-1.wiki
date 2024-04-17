@@ -2,16 +2,17 @@
 
 # EAP
 
-![Inserir um pouquinho de texto](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/39592930-99ad-431b-a2a3-f24063d8bcf9)
+![Inserir um pouquinho de texto (1)](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/3832c8c2-3451-4490-8b9f-b1a5b8701780)
+
 
 
 ## Gerenciamento de Tempo do Projeto
 
 # Cronograma
 
-![cronograma1](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/6649c084-91c5-456e-aeb2-4020ab914f2b)
-![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/b1ad61e1-a2fd-491b-b50f-e905f58f4aa5)
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/cd875de4-385b-4398-9b1b-3da37a20745d)
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/4bb70b11-5df3-411d-82a9-6add8148a946)
 
 # Diagrama de Gantt
 
-![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/c2a0c2d5-3cf3-4f37-a624-e83ba0a9bdb6)
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/c904ae9b-1682-4bea-b8e5-f447cf00aaa3)
