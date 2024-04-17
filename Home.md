@@ -8,3 +8,6 @@
 
 # Gerência
 * JULIA IACOVELLIS PINHO
+
+# Professor
+* DIOGO SILVEIRA MENDONCA
