@@ -65,6 +65,32 @@ A concepção do projeto consiste na elaboração de uma plataforma online Proje
 | Custo diário por desenvolvedor          | R$ 124,66                 |
 | Custo total diário para os 4 desenvolvedores | R$ 498,64            |
 
+* Valor Presente Líquido (VPL):
+
+Considerando as projeções financeiras e os custos associados ao projeto, o Valor Presente Líquido indica que os benefícios líquidos esperados superam os custos de investimento inicial. Como não temos valores específicos para os fluxos de caixa, realizaremos uma análise baseada em suposições.
+
+ Suponhamos que os fluxos de caixa anuais sejam os mesmos nos anos subsequentes:
+- Ano 1: R$ 150.000,00
+- Ano 2: R$ 150.000,00
+- Ano 3: R$ 150.000,00
+- Ano 4: R$ 150.000,00
+- Ano 5: R$ 150.000,00
+
+* Utilizando a fórmula para o cálculo da VPL:
+
+Assumindo uma taxa de desconto de 10% ao ano, podemos calcular o VPL. Teríamos um VPL de aproximadamente R$ 540.561,58.
+
+* Período de Retorno:
+
+O período de retorno do investimento está projetado para ser de 9 meses após o lançamento da plataforma. Ou seja, em 9 meses após o lançamento, espera-se que o investimento inicial seja recuperado através dos benefícios gerados pelo ProjectEase.
+
+* Índice Benefício-Custo (IBC):
+
+Supondo que, ao longo de um período de 12 meses, o ProjectEase consiga gerar um aumento de 25% na eficiência da gestão de projetos para as empresas. Se uma empresa estava economizando, em média, R$ 8.000,00 por mês em custos de projeto antes da implementação do ProjectEase, então teríamos um aumento anual de:
+
+- Benefícios Líquidos = 12 meses × 25% x R$ 8.000,00 = R$ 24.000,00
+- Custos do Projeto = R$ 20.000,00
+- IBC = Benefícios Líquidos / Custos do Projeto
 
 
 ## Critérios de Aceitação e Término do Projeto
