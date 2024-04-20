@@ -50,48 +50,34 @@ A concepção do projeto consiste na elaboração de uma plataforma online Proje
 * Teste Final Back-End (Equipe de Gerência) – 01/07/2024
 * Entrega do Back-End (Equipe de Desenvolvimento) –11/07/2024
 
-## Business Case
+## Business Case (simplificado)
 
-### Custo dos Desenvolvedores:
+### Valores das contratações:
+| Tipo de Contrato     | Mensal (R$) | Semestral (R$)    | Anual (R$)       |
+|----------------------|--------------|--------------------|------------------|
+| Startups             | 72,00        | 57,60 (20% off)    | 43,20 (40% off)  |
+| Empresas grandes     | 132,00       | 105,60 (20% off)   | 79,20 (40% off)  |
+| Empresa junior       | 0,00         | 0,00               | 0,00             |
+
+
+### Dados base:
 
 | Parâmetro                               | Detalhes                  |
 |-----------------------------------------|---------------------------|
 | Número de desenvolvedores               | 3                         |
 | Número de gerentes                      | 1                         |
-| Salário dos desenvolvedores e gerentes  | R$ 15,60 (hora)           |
-| Horas trabalhadas por dia               | 8 horas                   |
-| Número de dias de desenvolvimento       | 74                        |
-| Salário total dos desenvolvedores       | R$ 36.940,00              |
-| Custo diário por desenvolvedor          | R$ 124,66                 |
-| Custo total diário para os 4 desenvolvedores | R$ 498,64            |
+| Salário dos desenvolvedores e gerentes  | R$ 16,00 (hora)           |
+| Horas trabalhadas por dia               | 4 horas                   |
+| Salário mensal total dos desenvolvedores e gerente | R$ 5120,00 (R$ 1280,00 cada |
+| Custos de Hardware e Software (custos iniciais)         | R$ 1.500,00                 |
+| Custo operacionais | R$ 220,00            |
+| CAC (Custo de Aquisição de Clientes) | R$ 5000,00            |
+| Média de assinantes mensais | 12.5            |
+| Média de valor da contratação (Assinatura mensal Startup + Assinatura mensal Empresa Grande)/2  | R$ 102,00            |
 
-* Valor Presente Líquido (VPL):
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/865eebf9-23cd-4c97-ac08-5cd2be19e86f)
 
-Considerando as projeções financeiras e os custos associados ao projeto, o Valor Presente Líquido indica que os benefícios líquidos esperados superam os custos de investimento inicial. Como não temos valores específicos para os fluxos de caixa, realizaremos uma análise baseada em suposições.
-
- Suponhamos que os fluxos de caixa anuais sejam os mesmos nos anos subsequentes:
-- Ano 1: R$ 150.000,00
-- Ano 2: R$ 150.000,00
-- Ano 3: R$ 150.000,00
-- Ano 4: R$ 150.000,00
-- Ano 5: R$ 150.000,00
-
-* Utilizando a fórmula para o cálculo da VPL:
-
-Assumindo uma taxa de desconto de 10% ao ano, podemos calcular o VPL. Teríamos um VPL de aproximadamente R$ 540.561,58.
-
-* Período de Retorno:
-
-O período de retorno do investimento está projetado para ser de 9 meses após o lançamento da plataforma. Ou seja, em 9 meses após o lançamento, espera-se que o investimento inicial seja recuperado através dos benefícios gerados pelo ProjectEase.
-
-* Índice Benefício-Custo (IBC):
-
-Supondo que, ao longo de um período de 12 meses, o ProjectEase consiga gerar um aumento de 25% na eficiência da gestão de projetos para as empresas. Se uma empresa estava economizando, em média, R$ 8.000,00 por mês em custos de projeto antes da implementação do ProjectEase, então teríamos um aumento anual de:
-
-- Benefícios Líquidos = 12 meses × 25% x R$ 8.000,00 = R$ 24.000,00
-- Custos do Projeto = R$ 20.000,00
-- IBC = Benefícios Líquidos / Custos do Projeto
-
+https://cefetrjbr-my.sharepoint.com/:x:/g/personal/15019261793_cefet-rj_br/EVySkPhRuIVMoYTrpKssZdcB7Mw2_teizfKojQ3pas8e-Q?e=So1Lhk
 
 ## Critérios de Aceitação e Término do Projeto
 
