@@ -45,10 +45,10 @@ A concepção do projeto consiste na elaboração de uma plataforma online Proje
 ## Cronograma de Marcos
 
 * Planejamento (Equipe de Desenvolvimento) – 15/04/2024
-* Teste Final Front-End (Equipe de Gerência) – 01/07/2024
-* Entrega do Front-End (Equipe de Desenvolvimento) – 09/07/2024
-* Teste Final Back-End (Equipe de Gerência) – 01/07/2024
-* Entrega do Back-End (Equipe de Desenvolvimento) –11/07/2024
+* Teste Final Front-End (Equipe de Gerência) – 02/07/2024
+* Entrega do Front-End (Equipe de Desenvolvimento) – 10/07/2024
+* Teste Final Back-End (Equipe de Gerência) – 02/07/2024
+* Entrega do Back-End (Equipe de Desenvolvimento) –12/07/2024
 
 ## Business Case (simplificado)
 
