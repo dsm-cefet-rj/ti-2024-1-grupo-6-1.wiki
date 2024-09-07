@@ -7,6 +7,15 @@
 | Impacto se a mudança não for efetuada                      |     Imprecisão no controle e monitoramento do cronograma de marcos já previamente estabelecido  |
 | Mudanças efetuadas                                |     [Planejamento do Escopo e Tempo](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/wiki/2-%E2%80%90-Planejamento-Escopo-e-Tempo#cronograma-e-diagrama-de-gantt)                                    | 
 
+# 1 Status Report Escopo
+
+![image](https://github.com/user-attachments/assets/2c91435b-98a6-436b-9e49-81bd420534b6)
+![image](https://github.com/user-attachments/assets/97b2855c-15a7-4241-94f7-6c8b4d3dcf61)
+
+![image](https://github.com/user-attachments/assets/72270aa4-6aa6-4dfb-a816-88b69a615459)
+![image](https://github.com/user-attachments/assets/1c641b63-e6aa-4953-bb0e-e7c86872c97f)
+![image](https://github.com/user-attachments/assets/26dc9cb1-8b14-4cc3-8bcc-e50ff3e9b2a2)
+
 ## 1.1. Conquistas
 As rotas de usuário, animal, favoritos e visita foram concluídas com sucesso.
 A modelagem do banco de dados MongoDB foi finalizada.
