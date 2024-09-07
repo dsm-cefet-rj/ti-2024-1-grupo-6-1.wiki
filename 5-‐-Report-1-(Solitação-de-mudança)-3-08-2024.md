@@ -18,8 +18,7 @@
 
 
 ## 1.1. Conquistas
-As rotas de usuário foram concluídas com sucesso.
-Os controladores estão completos.
+Criação das primeiras funcionalidades no backend.
 
 ## 1.2. Problemas
 A falta de clareza nas especificações de algumas funcionalidades está gerando dúvidas e atrasando o desenvolvimento.
