@@ -10,11 +10,12 @@
 # 1 Status Report Escopo
 
 ![image](https://github.com/user-attachments/assets/2c91435b-98a6-436b-9e49-81bd420534b6)
-![image](https://github.com/user-attachments/assets/97b2855c-15a7-4241-94f7-6c8b4d3dcf61)
+![image](https://github.com/user-attachments/assets/a4a2900e-d0a0-43ea-bf32-e4a884b6706a)
 
-![image](https://github.com/user-attachments/assets/72270aa4-6aa6-4dfb-a816-88b69a615459)
-![image](https://github.com/user-attachments/assets/1c641b63-e6aa-4953-bb0e-e7c86872c97f)
-![image](https://github.com/user-attachments/assets/26dc9cb1-8b14-4cc3-8bcc-e50ff3e9b2a2)
+![image](https://github.com/user-attachments/assets/66593be6-728c-48b7-893d-0e1004b96b3f)
+![image](https://github.com/user-attachments/assets/39cd61c1-feee-4b99-852d-b8e6f54501ad)
+![image](https://github.com/user-attachments/assets/2da6971f-18ab-44ec-a4ee-62f8462879ae)
+
 
 ## 1.1. Conquistas
 As rotas de usuário, animal, favoritos e visita foram concluídas com sucesso.
