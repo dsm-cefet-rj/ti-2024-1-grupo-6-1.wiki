@@ -13,10 +13,10 @@ A modelagem do banco de dados MongoDB foi finalizada.
 Os controladores para usuário, animal, favoritos e visita estão completos.
 
 ## 1.2. Problemas
-A rota de adoção está atrasada, o que coloca em risco a criação das demais rotas.
+A falta de clareza nas especificações de algumas funcionalidades está gerando dúvidas e atrasando o desenvolvimento.
 
 ## 1.3. Riscos
-Os atrasos nos entregáveis podem impactar o cronograma de outras tarefas subsequentes.
+A equipe de desenvolvimento tem pouca experiência com novas tecnologias implementadas no projeto, aumentando a chance de erros e atrasos no processo de entrega.
 
 ## 1.4. Principais mudanças e solicitações de alteração
 Até o momento, não houve solicitações de alteração.
