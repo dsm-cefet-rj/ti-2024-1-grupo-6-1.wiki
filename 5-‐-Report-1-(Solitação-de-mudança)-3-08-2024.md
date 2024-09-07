@@ -18,9 +18,8 @@
 
 
 ## 1.1. Conquistas
-As rotas de usuário, animal, favoritos e visita foram concluídas com sucesso.
-A modelagem do banco de dados MongoDB foi finalizada.
-Os controladores para usuário, animal, favoritos e visita estão completos.
+As rotas de usuário foram concluídas com sucesso.
+Os controladores estão completos.
 
 ## 1.2. Problemas
 A falta de clareza nas especificações de algumas funcionalidades está gerando dúvidas e atrasando o desenvolvimento.
