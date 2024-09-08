@@ -7,7 +7,8 @@
 | Impacto se a mudança não for efetuada                      |     Imprecisão no controle e monitoramento do cronograma de marcos já previamente estabelecido  |
 | Mudanças efetuadas                                |     [Planejamento do Escopo e Tempo](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/wiki/2-%E2%80%90-Planejamento-Escopo-e-Tempo#cronograma-e-diagrama-de-gantt)                                    | 
 
-# 1 Status Report Escopo
+
+# Status Report Escopo
 
 
 ![image](https://github.com/user-attachments/assets/10f8c72a-c641-48be-88e4-3d4237f0451e)
@@ -25,20 +26,20 @@
 
 
 
-## 1.1. Conquistas
+## Conquistas
 * Prototipagem feita corretamente.
 * Criação das primeiras funcionalidades no back-end.
 * Criação de rotas (paginas) feitas.
 * Bom avanço no front-end.
 
-## 1.2. Problemas
+## Problemas
 * A falta de clareza nas especificações de algumas funcionalidades está gerando dúvidas e atrasando o desenvolvimento.
 
-## 1.3. Riscos
+## Riscos
 * A equipe de desenvolvimento tem pouca experiência com novas tecnologias implementadas no projeto, aumentando a chance de erros e atrasos no processo de entrega.
 
-## 1.4. Principais mudanças e solicitações de alteração
+## Principais mudanças e solicitações de alteração
 * Solicitação de alteração no planejamento do escopo do projeto, referente ao cronograma de marcos e ao calendário.
 
-## 1.5. Próximos Passos
+## Próximos Passos
 * Será iniciado a etapa de criação de serviços e operações no MongoDB.
