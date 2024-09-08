@@ -10,11 +10,19 @@
 # 1 Status Report Escopo
 
 
-![image](https://github.com/user-attachments/assets/a4a2900e-d0a0-43ea-bf32-e4a884b6706a)
+![image](https://github.com/user-attachments/assets/10f8c72a-c641-48be-88e4-3d4237f0451e)
 
-![image](https://github.com/user-attachments/assets/66593be6-728c-48b7-893d-0e1004b96b3f)
-![image](https://github.com/user-attachments/assets/39cd61c1-feee-4b99-852d-b8e6f54501ad)
-![image](https://github.com/user-attachments/assets/2da6971f-18ab-44ec-a4ee-62f8462879ae)
+
+![image](https://github.com/user-attachments/assets/769ca24b-27fd-4cb3-8fcb-f934673ad7b6)
+
+![image](https://github.com/user-attachments/assets/d70e1356-3b12-407a-91b6-3f10f571c1ce)
+
+![image](https://github.com/user-attachments/assets/dfa2c0aa-362b-425a-a157-80b03e91ec81)
+
+![image](https://github.com/user-attachments/assets/3b49583e-4ff8-41e7-a688-6a79e1683948)
+
+![image](https://github.com/user-attachments/assets/f38577e5-ab20-4139-b442-e79f970a3855)
+
 
 
 ## 1.1. Conquistas
