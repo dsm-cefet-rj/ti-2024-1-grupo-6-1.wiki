@@ -32,7 +32,7 @@
 * Bom avanço no front-end.
 
 ## 1.2. Problemas
-A falta de clareza nas especificações de algumas funcionalidades está gerando dúvidas e atrasando o desenvolvimento.
+* A falta de clareza nas especificações de algumas funcionalidades está gerando dúvidas e atrasando o desenvolvimento.
 
 ## 1.3. Riscos
 * A equipe de desenvolvimento tem pouca experiência com novas tecnologias implementadas no projeto, aumentando a chance de erros e atrasos no processo de entrega.
