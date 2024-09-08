@@ -17,3 +17,9 @@
 | 8      | Externo   | Imprevistos durante o projeto                   | 3             | 3          | Aceitar                          | Realocar as funções dos desenvolvedores e manter comunicação constante.                        |
 | 9      | Gestão    | Falta de documentação do processo               | 3             | 1          | Prevenir                         | Documentar cada etapa realizada e garantir atas de todas as reuniões.                          |
 
+# Matriz de Engajamento de partes interessadas
+
+![image](https://github.com/user-attachments/assets/c27cb89e-618e-43a1-87f3-9364d12baf46)
+
+### Justificativa de diferença
+* Gerentes Suellen Ribeiro e Natã Belo se juntaram a equipe após a volta as atividades pós-greve.
