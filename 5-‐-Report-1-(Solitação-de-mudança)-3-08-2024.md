@@ -26,19 +26,19 @@
 
 
 ## 1.1. Conquistas
-Prototipagem feita corretamente.
-Criação das primeiras funcionalidades no back-end.
-Criação de rotas (paginas) feitas.
-Bom avanço no front-end.
+* Prototipagem feita corretamente.
+* Criação das primeiras funcionalidades no back-end.
+* Criação de rotas (paginas) feitas.
+* Bom avanço no front-end.
 
 ## 1.2. Problemas
 A falta de clareza nas especificações de algumas funcionalidades está gerando dúvidas e atrasando o desenvolvimento.
 
 ## 1.3. Riscos
-A equipe de desenvolvimento tem pouca experiência com novas tecnologias implementadas no projeto, aumentando a chance de erros e atrasos no processo de entrega.
+* A equipe de desenvolvimento tem pouca experiência com novas tecnologias implementadas no projeto, aumentando a chance de erros e atrasos no processo de entrega.
 
 ## 1.4. Principais mudanças e solicitações de alteração
-Solicitação de alteração no planejamento do escopo do projeto, referente ao cronograma de marcos e ao calendário.
+* Solicitação de alteração no planejamento do escopo do projeto, referente ao cronograma de marcos e ao calendário.
 
 ## 1.5. Próximos Passos
-Será iniciado a etapa de criação de serviços e operações no MongoDB.
+* Será iniciado a etapa de criação de serviços e operações no MongoDB.
