@@ -9,7 +9,7 @@
 
 # 1 Status Report Escopo
 
-![image](https://github.com/user-attachments/assets/2c91435b-98a6-436b-9e49-81bd420534b6)
+
 ![image](https://github.com/user-attachments/assets/a4a2900e-d0a0-43ea-bf32-e4a884b6706a)
 
 ![image](https://github.com/user-attachments/assets/66593be6-728c-48b7-893d-0e1004b96b3f)
@@ -18,7 +18,10 @@
 
 
 ## 1.1. Conquistas
-Criação das primeiras funcionalidades no backend.
+Prototipagem feita corretamente.
+Criação das primeiras funcionalidades no back-end.
+Criação de rotas (paginas) feitas.
+Bom avanço no front-end.
 
 ## 1.2. Problemas
 A falta de clareza nas especificações de algumas funcionalidades está gerando dúvidas e atrasando o desenvolvimento.
@@ -27,7 +30,7 @@ A falta de clareza nas especificações de algumas funcionalidades está gerando
 A equipe de desenvolvimento tem pouca experiência com novas tecnologias implementadas no projeto, aumentando a chance de erros e atrasos no processo de entrega.
 
 ## 1.4. Principais mudanças e solicitações de alteração
-Até o momento, não houve solicitações de alteração.
+Solicitação de alteração no planejamento do escopo do projeto, referente ao cronograma de marcos e ao calendário.
 
 ## 1.5. Próximos Passos
-A prioridade é concluir as tarefas em atraso e dar início às próximas atividades para assegurar o cumprimento dos prazos.
+A prioridade é dar início às próximas atividades para assegurar o cumprimento dos prazos.
