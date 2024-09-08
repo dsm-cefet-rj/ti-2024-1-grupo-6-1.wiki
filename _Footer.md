@@ -13,3 +13,10 @@ Este relatório tem como propósito principal encerrar formalmente o projeto, fo
 
 ## 3. Metas do Relatório de Encerramento do Projeto
 Este Termo de Encerramento do Projeto tem como objetivos validar os resultados alcançados, destacar as principais métricas de sucesso, a gestão da comunicação, os riscos enfrentados, as lições aprendidas e informações complementares. Além disso, busca identificar os principais destaques do projeto, as melhores práticas aplicadas e os aprendizados que poderão ser utilizados em futuros projetos, concluindo formalmente o trabalho realizado.
+
+## 4. Métricas do Projeto
+
+
+## 5. Encerramento do Projeto
+
+## 6. Revisão dos Produtos
