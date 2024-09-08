@@ -17,7 +17,7 @@
 ![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-6-1/assets/132217524/612e89ad-4f93-40d2-a120-d045ef50dbaf)
 
 
-# 2. Cronogram do Projeto(Back-end) após pedido de mudança
+# 2. Cronograma do Projeto(Back-end) após pedido de mudança
 ![image](https://github.com/user-attachments/assets/57f9516b-a1c0-450d-ae7d-49d263ae67cc)
 ![image](https://github.com/user-attachments/assets/8e9f11fd-c333-4be4-97e4-ee2758b019ce)
 ![image](https://github.com/user-attachments/assets/d9d7f11e-e798-4a8d-91dd-101627ca5498)
