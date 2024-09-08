@@ -41,4 +41,4 @@ A equipe de desenvolvimento tem pouca experiência com novas tecnologias impleme
 Solicitação de alteração no planejamento do escopo do projeto, referente ao cronograma de marcos e ao calendário.
 
 ## 1.5. Próximos Passos
-Será iniciado a etapa de criação de serviços e integração do MongoDB.
+Será iniciado a etapa de criação de serviços e operações no MongoDB.
